@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/fabysoouza/fabysoouza/main/assets/banner.svg" width="100%" alt="Fabiana Reis - UX/UI Design e Front-end" />
+<img src="https://raw.githubusercontent.com/fabysoouza/fabysoouza/main/banner.svg" width="100%" alt="Fabiana Reis - UX/UI Design e Front-end" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=FF69B4&center=true&vCenter=true&width=640&lines=Engenharia+de+Software+com+foco+em+UX%2FUI+e+front-end;Desenvolvendo+front-end+bonito+e+funcional;Buscando+est%C3%A1gio+remoto" alt="typing" /></a>
 
